@@ -22,7 +22,7 @@
             font-size: 1.5em;
             margin-top: 20px;
         }
-        p, ul {
+        p, ul, ol {
             font-size: 1em;
             line-height: 1.6;
             color: #d4d4d4;
@@ -38,12 +38,12 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p><strong>Last updated:</strong> 29/12/2026</p>
+    <p><strong>Last updated:</strong> 31/12/2026</p>
 
     <p>This policy explains how AeolianCodelab and Google handle your data when you use Duck The Brave Duck. It also explains how you can manage or delete your data.</p>
 
     <h2>1. Data on your device</h2>
-    <p>The app may save settings and progress on your device so you can pick up where you left off. AeolianCodelab does not keep a copy of these local saves on its own servers.</p>
+    <p>The app may save settings and progress on your device so you can pick up where you left off. AeolianCodelab does not keep a copy of these local saves on its own servers. On Android, signing in to Google Play Games also enables cloud synchronisation on Google’s servers, as explained in section 4.</p>
 
     <h2>2. Advertising</h2>
     <p>We use Google AdMob to show ads. Google’s Mobile Ads SDK automatically collects and shares data to deliver and measure ads, analyse performance and prevent fraud. Depending on your settings and the identifiers available, this can include the following information.</p>
@@ -60,14 +60,26 @@
     <p>Where available, use the app’s privacy options to review or change your choices. You can also manage your advertising ID in Android’s privacy settings.</p>
 
     <h2>4. Google Play Games Services</h2>
-    <p>The app uses Google Play Games Services for features such as achievements and leaderboards. When you sign in, Google may process your player ID, profile name, profile picture, scores and achievements to identify your profile and track your results.</p>
+    <p>The app uses Google Play Games Services for achievements, leaderboards and cloud saves. When you sign in, Google may process your player ID, profile name, profile picture, scores and achievements to identify your profile and track your results.</p>
     <p>Depending on your profile settings, other players may see your profile and results on leaderboards. You can manage profile visibility in your Google Play Games settings.</p>
 
-    <h2>5. How long data is kept and how to delete it</h2>
-    <p>Local saves remain on your device until they are replaced or deleted. To remove them, open Android settings, select this app under <strong>Apps</strong> and choose <strong>Storage → Clear storage</strong>, or uninstall the app. This may permanently erase your progress.</p>
-    <p>Clearing local storage does not delete separate backups or data held by Google. If Android has backed up the app’s data, you can manage those copies in your device’s backup settings. Restoring a backup may bring back deleted data.</p>
-    <p>To delete data for this game from Google Play Games, open your Play Games settings and choose this game under <strong>Delete individual game data</strong>. You can do this without deleting your entire Play Games profile. Clearing the app’s local storage is a separate step.</p>
-    <p>Google’s retention periods depend on the type of data and why it was collected. See <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> for details about storage, sharing and how to request deletion.</p>
+    <p><strong>Cloud saves (progress snapshots).</strong> On Android, while the startup screen is active and you are signed in to Google Play Games, the app attempts to read and synchronise a saved-game snapshot associated with that account. Sign-in can happen automatically. Google stores the snapshot on its servers so the app can restore and reconcile previously saved progress, including after reinstalling or on another device using the same account.</p>
+    <p>If the cloud snapshot is empty, the app uploads the whole local save. This can include per-level best scores; cumulative statistics such as games played, deaths, distance travelled, gold and stars collected, and upgrades bought; character-unlock and first-run flags; selected character and level; music and reduced-motion settings; login and policy-acceptance flags; pending stage-unlock notifications; and, where present, route history and shop offer state.</p>
+    <p>For an existing valid snapshot, the app merges higher cumulative statistics and per-level best scores, and preserves an unlocked cat character and a first run having started if either save records them. It saves changed progress on the device and writes back to the cloud when cloud progress needs updating. Other fields already in the cloud snapshot can remain there, but this progress merge does not restore or refresh those settings and histories. Progress is reconciled using these values, rather than by choosing whichever entire save was played most recently.</p>
+    <p>Restoration depends on previously synchronised progress, successful sign-in and synchronisation. Cloud snapshots are separate from public leaderboard results. Google’s Saved Games service can cache save changes on a device while offline and synchronise them after reconnection. See <a href="https://developer.android.com/games/pgs/savedgames">Google’s Saved Games documentation</a>.</p>
+
+    <h2 id="data-deletion">5. How long data is kept and how to delete it</h2>
+    <p>Local saves remain on your device until they are replaced or deleted. Google Play Games cloud snapshots are stored separately and may remain available for restoration until updated or deleted. The app does not set a fixed expiry period for these snapshots.</p>
+    <p>Clearing local storage or uninstalling the app does not delete its Google Play Games cloud save. Signing in again can restore previously synchronised progress. Deleting cloud data alone does not clear saves on your devices; retained local progress can be uploaded again during a later successful synchronisation.</p>
+    <p>To remove saved progress from both your devices and Google Play Games:</p>
+    <ol>
+        <li>Stop the game on all devices where you played it, and keep it closed while deleting data, to reduce the risk of another device restoring or uploading an existing save.</li>
+        <li>For the Google account used with this game, use <strong>Delete individual game data</strong> in Google Play Games settings to select Duck The Brave Duck and delete its game data. You can keep your Play Games profile. Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s current deletion instructions</a>; menu locations and labels may vary. This may also remove achievements and other Play Games progress.</li>
+        <li>Remove local saves on every device where you played. In Android settings, select the app under <strong>Apps</strong> and choose <strong>Storage → Clear storage</strong>, or uninstall it. Clearing the cache alone does not remove saved progress.</li>
+        <li>If Android or another device backup contains the app’s data, manage those copies separately in your backup settings. Restoring an old backup or reopening the game on a device that still has saved progress can bring progress back or create another cloud save.</li>
+    </ol>
+    <p>Deleting saved progress can permanently erase it. If you do not want cloud synchronisation, use your <a href="https://support.google.com/googleplay/answer/3129346?hl=en">Google Play Games settings</a> to manage automatic sign-in and keep the game signed out. Signing out does not delete an existing cloud save.</p>
+    <p>Google controls retention and deletion within its services; deletion may take time. Play Games data and Play History are separate, so deleting one does not delete the other. See <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s deletion guidance</a>, <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. For help with data handled by AeolianCodelab, use the contact details in section 7.</p>
 
     <h2>6. Changes to this policy</h2>
     <p>We will post updates on this page and revise the date above.</p>
